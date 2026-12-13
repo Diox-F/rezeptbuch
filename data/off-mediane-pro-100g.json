@@ -1,0 +1,56 @@
+{
+ "joghurt": {
+  "n": 51,
+  "energy-kcal_100g": 69,
+  "proteins_100g": 4.4,
+  "carbohydrates_100g": 4.5,
+  "sugars_100g": 4.5,
+  "fat_100g": 3.8,
+  "fiber_100g": 0
+ },
+ "hafer": {
+  "n": 92,
+  "energy-kcal_100g": 372.0,
+  "proteins_100g": 13.2,
+  "carbohydrates_100g": 59.0,
+  "sugars_100g": 0.8,
+  "fat_100g": 7.0,
+  "fiber_100g": 10.0
+ },
+ "heidel": {
+  "n": 51,
+  "energy-kcal_100g": 52,
+  "proteins_100g": 0.7,
+  "carbohydrates_100g": 9.1,
+  "sugars_100g": 8.6,
+  "fat_100g": 0.5,
+  "fiber_100g": 2.86
+ },
+ "honig": {
+  "n": 83,
+  "energy-kcal_100g": 306,
+  "proteins_100g": 0.4,
+  "carbohydrates_100g": 75.1,
+  "sugars_100g": 75,
+  "fat_100g": 0.1,
+  "fiber_100g": 0.0
+ },
+ "walnuss": {
+  "n": 90,
+  "energy-kcal_100g": 708.0,
+  "proteins_100g": 16.3,
+  "carbohydrates_100g": 6.1,
+  "sugars_100g": 2.7,
+  "fat_100g": 68.0,
+  "fiber_100g": 6.1
+ },
+ "zimt": {
+  "n": 13,
+  "energy-kcal_100g": 255,
+  "proteins_100g": 3.3,
+  "carbohydrates_100g": 27.5,
+  "sugars_100g": 4.8,
+  "fat_100g": 1.2,
+  "fiber_100g": 0
+ }
+}

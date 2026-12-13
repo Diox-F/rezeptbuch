@@ -1,0 +1,21 @@
+{
+  "name": "rezeptbuch",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Rezeptbuch – installierbare, offline-fähige Rezept-App (PWA) im iOS-Stil",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build && node scripts/build-sw.mjs",
+    "preview": "vite preview --host --port 4173",
+    "test": "node --test tests/unit/*.test.mjs",
+    "test:e2e": "node tests/e2e/app.e2e.mjs",
+    "assets": "node scripts/make-assets.mjs",
+    "photo": "python scripts/render-photo.py"
+  },
+  "devDependencies": {
+    "lucide-static": "^0.468.0",
+    "playwright-core": "^1.66.0",
+    "vite": "^6.0.0"
+  }
+}

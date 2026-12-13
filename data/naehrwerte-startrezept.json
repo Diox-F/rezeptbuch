@@ -1,0 +1,34 @@
+{
+ "exact": {
+  "kcal": 334.085,
+  "protein": 12.577899999999998,
+  "carbs": 34.9495,
+  "sugar": 16.824399999999997,
+  "fat": 14.8606,
+  "fiber": 5.04
+ },
+ "rounded": {
+  "kcal": 335,
+  "protein": 13,
+  "carbs": 35,
+  "fat": 15,
+  "fiber": 5,
+  "sugar": 17
+ },
+ "portion_g": {
+  "joghurt": 150,
+  "hafer": 30,
+  "heidel": 50,
+  "honig": 7,
+  "walnuss": 10,
+  "zimt": 0.3
+ },
+ "samples": {
+  "joghurt": 51,
+  "hafer": 92,
+  "heidel": 51,
+  "honig": 83,
+  "walnuss": 90,
+  "zimt": 13
+ }
+}
