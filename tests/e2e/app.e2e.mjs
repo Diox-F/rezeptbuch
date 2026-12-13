@@ -2,6 +2,7 @@
 // Prüft die gebaute App (dist/): Startrezept, Detail auf/zu, Gesten, Portionen, Einkaufsliste,
 // Editor mit Foto, Favorit, Suche, Backup hin und zurück, Offline-Neustart, Hell/Dunkel, Bildrate.
 // Aufruf: npm run build && node tests/e2e/app.e2e.mjs     Fotos: test-out/
+// Live prüfen: RB_URL=https://diox-f.github.io/rezeptbuch/ node tests/e2e/app.e2e.mjs
 import { chromium } from 'playwright-core';
 import http from 'node:http';
 import { readFileSync, existsSync, mkdirSync, statSync, writeFileSync } from 'node:fs';
@@ -39,7 +40,8 @@ const server = http.createServer((req, res) => {
   res.end(readFileSync(f));
 });
 await new Promise((r) => server.listen(0, '127.0.0.1', r));
-const URL_ = `http://127.0.0.1:${server.address().port}/`;
+// RB_URL=https://diox-f.github.io/rezeptbuch/ prüft die veröffentlichte App statt dist/
+const URL_ = process.env.RB_URL || `http://127.0.0.1:${server.address().port}/`;
 
 const browser = await chromium.launch({ executablePath: EDGE, headless: true, args: ['--hide-scrollbars'] });
 const context = await browser.newContext({
@@ -57,7 +59,7 @@ await context.addInitScript(() => {
   delete Navigator.prototype.share;
   delete Navigator.prototype.canShare;
 });
-await context.grantPermissions(['clipboard-read', 'clipboard-write'], { origin: URL_ });
+await context.grantPermissions(['clipboard-read', 'clipboard-write'], { origin: new URL(URL_).origin });
 const page = await context.newPage();
 const errors = [];
 page.on('pageerror', (e) => errors.push(String(e.message || e)));
